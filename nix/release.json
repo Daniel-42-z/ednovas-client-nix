@@ -1,9 +1,9 @@
 {
-  "version": "1.1.104",
+  "version": "1.1.105",
   "sources": {
     "x86_64-linux": {
-      "url": "https://storage.ednovas.org/desktop/1.1.104/EdNovas-Cloud-1.1.104-Linux-x86_64.AppImage",
-      "hash": "sha256-IHPIsweSNKZ1cStAAiuS+DsFrFMgIYXw1qhNU1sdqCI=",
+      "url": "https://storage.ednovas.org/desktop/1.1.105/EdNovas-Cloud-1.1.105-Linux-x86_64.AppImage",
+      "hash": "sha256-ieJ+QxkN3DnDlskt6cJCagOVldl0OralUahkGdNbmEI=",
       "appImageArchitecture": "x86_64"
     }
   }
